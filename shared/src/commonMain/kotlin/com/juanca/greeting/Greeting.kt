@@ -10,4 +10,4 @@ class Greeting {
         add("Guess what this is > ${platform.name}!")
         add(daysPhrases())
     }
-}
+}@
